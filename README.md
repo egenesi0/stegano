@@ -1,6 +1,6 @@
 # Stegano - LSB Steganography Tool
 
-<p align="center"><img width="45%" alt="stegano-chameleon" src="https://github.com/acrazypie/acrazypie/blob/main/assets/stegano.png" /></p>
+<p align="center"><img width="45%" alt="stegano-chameleon" src="https://github.com/egenesi0/egenesi0/blob/main/assets/stegano.png" /></p>
 
 <br />
 
